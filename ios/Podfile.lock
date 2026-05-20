@@ -1,0 +1,29 @@
+PODS:
+  - Flutter (1.0.0)
+  - newrelic_mobile (1.2.4):
+    - Flutter
+    - NewRelicAgent (~> 7.7.1)
+  - NewRelicAgent (7.7.1)
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - newrelic_mobile (from `.symlinks/plugins/newrelic_mobile/ios`)
+
+SPEC REPOS:
+  trunk:
+    - NewRelicAgent
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  newrelic_mobile:
+    :path: ".symlinks/plugins/newrelic_mobile/ios"
+
+SPEC CHECKSUMS:
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  newrelic_mobile: 2bc7d19ec56ae2746c7ea4f9b3317b4cd3f93077
+  NewRelicAgent: 87691cbb1000642ca1e22d3f5dd80a13129f6eb0
+
+PODFILE CHECKSUM: 53a6aebc29ccee84c41f92f409fc20cd4ca011f1
+
+COCOAPODS: 1.16.2
